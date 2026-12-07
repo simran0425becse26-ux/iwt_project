@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Finds | Afterhours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-main">AFTER<span>HOURS</span></span><small>— City Discovery</small></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="mood-map.html">Mood Map</a>
+      <a href="local-finds.html" class="active">Local Finds</a>
+      <a href="weekend-edit.html">Weekend Edit</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <h1>Local <span>Finds</span></h1>
+    <p>Hidden gems, craft corners and underrated places the guidebooks forgot.</p>
+  </header>
+
+  <section class="section">
+    <div class="filterable">
+      <div class="filter-bar">
+        <p class="filter-label">Show me</p>
+        <div class="pills">
+          <input type="radio" name="type" id="f-all" checked>
+          <label for="f-all">All</label>
+          <input type="radio" name="type" id="f-art">
+          <label for="f-art">Art &amp; Craft</label>
+          <input type="radio" name="type" id="f-food">
+          <label for="f-food">Food &amp; Chai</label>
+          <input type="radio" name="type" id="f-out">
+          <label for="f-out">Outdoors</label>
+          <input type="radio" name="type" id="f-night">
+          <label for="f-night">Night Out</label>
+        </div>
+      </div>
+
+    <div class="card-grid">
+      <article class="card t-food">
+        <div class="card-img">
+          <img src="/images/chai.jpeg" alt="Sector 8 Chai Corner">
+          <span class="img-badge">Chai stop</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Sector 8 Chai Corner</h3>
+          <p>A tiny tea stall tucked behind the market that locals swear makes the best masala chai. No menu, no seating to speak of, just kettles, kulhads and a steady crowd of regulars.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Mornings and evenings</span></li>
+            <li><b>Vibe</b><span>Quick, no-frills</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Ask for it strong and drink it standing, like everyone else.</p>
+          <span class="location">Sector 8</span>
+          <p class="why">Why locals love it: Cheap, quick and always a regular crowd.</p>
+        </div>
+      </article>
+
+      <article class="card t-out">
+        <div class="card-img">
+          <img src="/images/Sukhna_regulatory_end.jpg" alt="Sukhna Lake Regulatory End">
+          <span class="img-badge">Quiet side of the lake</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Sukhna Lake Regulatory End</h3>
+          <p>The quiet side of the lake, away from the boats and the main promenade. Flat rocks, tall grass and long shadows make it a favourite for people who want the view without the noise.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Sunset</span></li>
+            <li><b>Vibe</b><span>Still, golden</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Carry water and a light jacket. It gets breezy.</p>
+          <span class="location">Sector 1</span>
+          <p class="why">Why locals love it: Sunsets without the selfie sticks.</p>
+        </div>
+      </article>
+
+      <article class="card t-art">
+        <div class="card-img">
+          <img src="/images/pierre.jpg" alt="Pierre Jeanneret Museum">
+          <span class="img-badge">Tiny design museum</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Pierre Jeanneret Museum</h3>
+          <p>A small house museum showing furniture and drawings by Pierre Jeanneret, who helped design the city. Compact and quiet, it rewards anyone who likes design or old objects with stories.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Weekday mornings</span></li>
+            <li><b>Vibe</b><span>Intimate, design-y</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Check the visiting days. It's a small place with limited hours.</p>
+          <span class="location">Sector 5</span>
+          <p class="why">Why locals love it: A design lover's secret that's rarely crowded.</p>
+        </div>
+      </article>
+
+      <article class="card t-food">
+        <div class="card-img">
+          <img src="/images/dhaba.png" alt="Late-Night Dhaba Stretch">
+          <span class="img-badge">After-midnight food</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Late-Night Dhaba Stretch</h3>
+          <p>Hot parathas, dal and chai served on steel plates well past midnight. It's where taxi drivers, night-shift workers and friends after a long evening end up.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>After 11 PM</span></li>
+            <li><b>Vibe</b><span>Warm, late, honest</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Keep it simple: dal, paratha and a tall glass of chai.</p>
+          <span class="location">Sector 26</span>
+          <p class="why">Why locals love it: It's where the city goes after the usual.</p>
+        </div>
+      </article>
+
+      <article class="card t-art">
+        <div class="card-img">
+          <img src="/images/tagore theatre.jpg" alt="Tagore Theatre">
+          <span class="img-badge">Live shows</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Tagore Theatre</h3>
+          <p>A performing arts venue that hosts plays, music evenings and cultural events. Check what's on and book something different. Even a small show can make a weeknight feel special.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Evenings</span></li>
+            <li><b>Vibe</b><span>Artsy, spontaneous</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Check the schedule online and pick something you wouldn't normally watch.</p>
+          <span class="location">Sector 18</span>
+          <p class="why">Why locals love it: Real performances and no tourist crowds.</p>
+        </div>
+      </article>
+
+      <article class="card t-out">
+        <div class="card-img">
+          <img src="/images/botanical.jpg" alt="Botanical Garden Walk">
+          <span class="img-badge">Green and quiet</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Botanical Garden Walk</h3>
+          <p>A peaceful stretch of trees, trails and open grass on the edge of town. It's far from the usual itinerary, so you'll often have large parts of it to yourself.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Early mornings</span></li>
+            <li><b>Vibe</b><span>Wild, quiet</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Wear walking shoes and bring water.</p>
+          <span class="location">Sector 38 West</span>
+          <p class="why">Why locals love it: Birdsong and almost no one else.</p>
+        </div>
+      </article>
+
+      <article class="card t-art">
+        <div class="card-img">
+          <img src="/images/kalagram.jpeg" alt="Kalagram">
+          <span class="img-badge">Traditional crafts</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Kalagram</h3>
+          <p>Chandigarh's arts and crafts village, and the home of the National Crafts Mela. Stalls sell handmade things like Khurja pottery, wooden toys, phulkari embroidery and carpets, while the programme adds folk dances, puppet shows and craft workshops.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Crafts Mela season (usually December)</span></li>
+            <li><b>Vibe</b><span>Colourful, hands-on</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Watch the artisans at work and buy straight from them. Check the mela dates before you plan.</p>
+          <span class="location">Manimajra</span>
+          <p class="why">Why locals love it: You meet the people who actually make the things.</p>
+        </div>
+      </article>
+
+      <article class="card t-art">
+        <div class="card-img">
+          <img src="/images/open art.jpg" alt="Open Hand Art Studios">
+          <span class="img-badge">Try pottery</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Open Hand Art Studios</h3>
+          <p>Run by the Chandigarh Lalit Kala Akademi, these studios host workshops in pottery (terracotta and clay) and printmaking (lino and woodcut), led by working artists. A rare place where you can get your hands dirty instead of just looking at art.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>When a workshop is running</span></li>
+            <li><b>Vibe</b><span>Messy, creative</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Follow the Akademi's announcements for upcoming workshops and register early.</p>
+          <span class="location">Chandigarh Lalit Kala Akademi</span>
+          <p class="why">Why locals love it: You learn a craft, not just look at one.</p>
+        </div>
+      </article>
+
+      <article class="card t-art">
+        <div class="card-img">
+          <img src="/images/punjab kala bhawan.jpg" alt="Punjab Kala Bhawan">
+          <span class="img-badge">Art exhibitions</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Hidden gem</span>
+          <h3>Punjab Kala Bhawan</h3>
+          <p>A cultural venue in Sector 16 that hosts art exhibitions and performances. Walk in when something is on and you might catch a painting show, a music evening or a theatre piece.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Evenings when an event is on</span></li>
+            <li><b>Vibe</b><span>Artsy, low-key</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Check local listings or the notice board to see what is on.</p>
+          <span class="location">Sector 16</span>
+          <p class="why">Why locals love it: Local art and performances with no tourist rush.</p>
+        </div>
+      </article>
+
+      
+      <article class="card t-night">
+        <div class="card-img">
+          <img src="/images/kitty su.jpg" alt="Kitty Su club">
+          <span class="img-badge">DJ nights</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Night out</span>
+          <h3>Kitty Su</h3>
+          <p>A club inside The Lalit hotel near Rajiv Gandhi IT Park, known for DJs, a powerful sound system, neon lighting, art installations and themed Saturday parties. It's the place to go when you want a proper night on the dance floor.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Saturday nights</span></li>
+            <li><b>Vibe</b><span>Loud, glossy, dance-first</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> It is usually open from about 8 PM to 1 AM. Carry a valid photo ID, as entry rules and the drinking age apply.</p>
+          <span class="location">The Lalit, Rajiv Gandhi IT Park</span>
+          <p class="why">Why locals love it: a full club night without leaving the city.</p>
+        </div>
+      </article>
+
+      <article class="card t-night">
+        <div class="card-img">
+          <img src="/images/downing.jpg" alt="Rooftop dance club">
+          <span class="img-badge">Rooftop &amp; games</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Night out</span>
+          <h3>10 Downing Street</h3>
+          <p>A rooftop dance club on the 6th floor of The Alisha Boutique Hotel in Industrial Area Phase 2, with a DJ, karaoke and motion-sensor games such as bowling. A good pick for a group that wants to dance, sing and play in the same night.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Weekend evenings</span></li>
+            <li><b>Vibe</b><span>Playful, group-friendly</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> Go in a group and try the karaoke and games first, before the dance floor fills up. Carry photo ID.</p>
+          <span class="location">Industrial Area Phase 2</span>
+          <p class="why">Why locals love it: dancing, karaoke and games on one rooftop, so nobody gets bored.</p>
+        </div>
+      </article>
+
+      <article class="card t-night">
+        <div class="card-img">
+          <img src="/images/whistling-duck02.webp" alt="Live music bar">
+          <span class="img-badge">Live gigs</span>
+        </div>
+        <div class="card-body">
+          <span class="tag gem">Night out</span>
+          <h3>Whistling Duck</h3>
+          <p>A Sector 26 spot with outdoor seating, DJ nights on Fridays and live gigs on Saturdays. More relaxed than a club, so it works for a big group that wants music and conversation in the same evening.</p>
+          <ul class="meta">
+            <li><b>Best time</b><span>Friday and Saturday evenings</span></li>
+            <li><b>Vibe</b><span>Casual, musical</span></li>
+          </ul>
+          <p class="tip"><strong>Try this:</strong> It opens around noon and runs until about midnight, so go early for a quieter table and stay for the music. Carry photo ID.</p>
+          <span class="location">Sector 26</span>
+          <p class="why">Why locals love it: live music and a relaxed table for the whole group.</p>
+        </div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <!-- SUGGEST A PLACE (opens the visitor's email app; replace the address below with yours) -->
+  <section class="section sand" id="suggest">
+    <div class="section-title">
+      <h2>Know a <span>hidden spot?</span></h2>
+      <p>Tell us about a place that deserves to be on Afterhours.</p>
+    </div>
+
+    <form class="form" action="mailto:youremail@example.com?subject=Afterhours%20place%20suggestion" method="post" enctype="text/plain">
+      <div class="form-row">
+        <div class="field">
+          <label for="s-place">Place name</label>
+          <input type="text" id="s-place" name="place" placeholder="e.g. The bookstore behind Sector 9 market" required>
+          <span class="hint">Please tell us the name of the place.</span>
+        </div>
+        <div class="field">
+          <label for="s-cat">Category</label>
+          <select id="s-cat" name="category" required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Café or food</option>
+            <option>Art or craft</option>
+            <option>Outdoors</option>
+            <option>Night out</option>
+            <option>Shopping</option>
+            <option>Something else</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="s-area">Sector or area</label>
+          <input type="text" id="s-area" name="area" placeholder="e.g. Sector 22, Mohali Phase 7" required>
+        </div>
+        <div class="field">
+          <label for="s-time">Best time to go</label>
+          <select id="s-time" name="best_time">
+            <option>Any time</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+            <option>Late night</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="s-why">Why is it special?</label>
+        <textarea id="s-why" name="why" rows="4" minlength="20" maxlength="300" placeholder="What makes it worth a visit? A line or two is perfect." required></textarea>
+        <span class="hint">Please write at least 20 characters.</span>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="s-name">Your name</label>
+          <input type="text" id="s-name" name="name" placeholder="Your name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="s-email">Your email</label>
+          <input type="email" id="s-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <span class="hint">Please enter a valid email address.</span>
+        </div>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" name="visited" value="yes">
+        I have visited this place myself
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Send suggestion</button>
+        <button type="reset" class="btn btn-ghost">Clear form</button>
+      </div>
+    </form>
+  </section>
+
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="index.html" class="logo"><span class="logo-main">AFTER<span>HOURS</span></span><small>— City Discovery</small></a>
+    <p>Your city, after the usual.</p>
+    <div class="footer-links">
+      <a href="explore.html">Explore</a>
+      <a href="mood-map.html">Mood Map</a>
+      <a href="local-finds.html">Local Finds</a>
+      <a href="weekend-edit.html">Weekend Edit</a>
+      <a href="local-finds.html#suggest">Suggest a place</a>
+    </div>
+    <p class="copyright">© 2026 Afterhours. Made in Chandigarh.</p>
+  </footer>
+
+</body>
+</html>
