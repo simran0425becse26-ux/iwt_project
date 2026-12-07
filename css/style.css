@@ -287,7 +287,7 @@ h1, h2, h3 {
   inset: 0;
   background:
     linear-gradient(rgba(42, 36, 32, 0.55), rgba(42, 36, 32, 0.92)),
-    url('/images/chd\ logo\ 1.jpg') center/cover;
+    url('../images/chd\ logo\ 1.jpg') center/cover;
   animation: kenBurns 20s ease-in-out infinite alternate;
   z-index: 0;
 }
